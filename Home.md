@@ -4,9 +4,9 @@ Welcome to the aiflowly-community wiki!
 
 Chat frontend UI for ChatGPT, Claude, Gemini. No Code AI Agent Builder: use text-to-text, text-to-image to create a custom AI workflows.
 
-## Features
+# Features
 
-### Switch between AI Chat UI and custom AI Agent builder
+## Switch between AI Chat UI and custom AI Agent builder
 
 **AI Chat frontend UI** can be used to create conversations with ChatGPT, Claude Sonnet, and Gemini models.
 
