@@ -6,4 +6,4 @@ Chat frontend UI for ChatGPT, Claude, Gemini. No Code AI Agent Builder: use text
 
 ## Features
 
-* [Switch between AI Chat UI and AI Agent Builder](/)
+* [Switch between AI Chat UI and AI Agent Builder](/Seamlessly-connect-AI-Chat-with-custom-AI-Agents-and-workflows)
